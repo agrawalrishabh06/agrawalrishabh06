@@ -8,7 +8,7 @@ UIUC MS · 5x Springer · 2 Patents
 ## About
 
 - Applied Scientist at **Dell** (since Feb 2024), building enterprise agentic AI platforms and shipping multi-agent and RAG products to production.
-- Research in **efficient LLMs for edge devices** (pruning, quantization, knowledge distillation), **LLM evaluation**, and **agentic systems**.
+- Research in **efficient LLMs for edge devices** (pruning, quantization, knowledge distillation), **LLM evaluation**, **AI agent evaluation**, and **agentic systems**.
 - M.S. in Predictive Analytics, **University of Illinois Urbana-Champaign**. Previously at **ZS** and **TCS**.
 - 5x Springer publications, 2 patents, and 1st place in the Ethical Hacking Competition at **IIT Kharagpur**.
 
@@ -22,4 +22,4 @@ UIUC MS · 5x Springer · 2 Patents
 
 ## Skills
 
-`Python` `PyTorch` `LLMs` `AI Agents` `Multi-Agent Orchestration` `RAG` `Fine-Tuning` `Small Language Models` `Quantization` `Pruning` `Knowledge Distillation` `LLM Evaluation` `Edge AI` `Deep Learning` `Machine Learning`
+`Python` `PyTorch` `LLMs` `AI Agents` `Multi-Agent Orchestration` `MCP` `RAG` `Fine-Tuning` `Small Language Models` `Quantization` `Pruning` `Knowledge Distillation` `LLM Evaluation` `Agent Evaluation` `Edge AI` `Deep Learning` `Machine Learning`
